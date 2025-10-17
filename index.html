@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooflix - Dein Smoothie-Finder</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header mit Gradient -->
+        <header class="header">
+            <h1 class="title">Smooflix</h1>
+            <p class="subtitle">Entdecke deinen perfekten Smoothie</p>
+        </header>
+
+        <!-- Suchbereich -->
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="smoothieInput" 
+                class="search-input" 
+                placeholder="Smoothie Name"
+                value="DrachenSmoothie"
+            >
+            <button id="searchButton" class="search-button">
+                Smoothie generieren
+            </button>
+        </div>
+
+        <!-- Ergebnis-Bereich -->
+        <div id="resultSection" class="result-section hidden">
+            <div class="smoothie-card">
+                <h2 id="smoothieName" class="smoothie-name">Bananen-Smoothie</h2>
+                
+                <div class="smoothie-image-container">
+                    <img id="smoothieImage" src="" alt="Smoothie" class="smoothie-image">
+                </div>
+
+                <div id="smoothieTaste" class="taste-badge">Fruchtig & Erfrischend</div>
+
+                <h3 class="ingredients-title">Zutaten</h3>
+                <ul id="ingredientsList" class="ingredients-list">
+                    <!-- Zutaten werden hier dynamisch eingefügt -->
+                </ul>
+            </div>
+        </div>
+
+        <!-- Lade-Anzeige -->
+        <div id="loadingSection" class="loading-section hidden">
+            <div class="loading-spinner"></div>
+            <p>Smoothie wird gemixt...</p>
+        </div>
+
+        <!-- Fehler-Anzeige -->
+        <div id="errorSection" class="error-section hidden">
+            <p id="errorMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
